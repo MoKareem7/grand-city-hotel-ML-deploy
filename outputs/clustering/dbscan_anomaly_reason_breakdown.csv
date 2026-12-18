@@ -1,0 +1,10 @@
+audit_trigger,flagged_count,pct_of_anomalies,pct_of_dataset,cancel_pct,mean_adr,mean_revenue
+Waitlist Block (DaysInWaitingList > 0),546,44.17,1.02,35.35,83.81,235.86
+Serial Canceler (PreviousCancellations >= 1),293,23.71,0.55,38.23,64.99,223.8
+Chronic Modifier (BookingChanges >= 3),257,20.79,0.48,17.51,116.76,538.04
+Ultra-Long Stay (TotalNights >= 14),130,10.52,0.24,76.15,107.52,2152.82
+Baby / Extreme Party (Babies >= 1 or Guests >= 5),87,7.04,0.16,24.14,140.16,582.64
+Zero-Rate / Pricing Error (ADR == 0),64,5.18,0.12,12.5,0.0,0.0
+Extreme Advance Hold (LeadTime >= 365),42,3.4,0.08,47.62,81.0,204.15
+Multi-Factor Rare Combination,23,1.86,0.04,39.13,128.52,1321.52
+Extreme High Rate (ADR >= 250),7,0.57,0.01,42.86,273.87,1078.43

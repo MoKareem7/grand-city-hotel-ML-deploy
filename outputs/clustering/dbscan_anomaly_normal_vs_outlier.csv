@@ -1,0 +1,14 @@
+metric,column,normal_count,outlier_count,normal_mean,normal_median,normal_max,outlier_mean,outlier_median,outlier_max,outlier_vs_normal_lift
+DaysInWaitingList (mean),DaysInWaitingList,52037,1236,0.055,0.0,34.0,41.65,0.0,391.0,756.75
+PreviousCancellations (mean),PreviousCancellations,52037,1236,0.017,0.0,1.0,0.828,0.0,21.0,48.93
+Babies (mean),Babies,52037,1236,0.006,0.0,1.0,0.085,0.0,10.0,15.4
+BookingChanges (mean),BookingChanges,52037,1236,0.214,0.0,4.0,1.405,0.0,18.0,6.57
+Zero-ADR Rate (%),IsZeroADR,52037,1236,1.708,0.0,100.0,5.178,0.0,100.0,3.03
+TotalNights (mean),TotalNights,52037,1236,3.096,3.0,18.0,5.057,3.0,48.0,1.63
+"LeadTime (days, mean)",LeadTime,52037,1236,76.361,50.0,629.0,138.131,130.0,629.0,1.81
+TotalGuests (mean),TotalGuests,52037,1236,2.023,2.0,5.0,1.935,2.0,12.0,0.96
+"ADR (EUR, mean)",ADR,52037,1236,111.615,106.0,510.0,92.541,84.345,318.5,0.83
+"TotalRevenue (EUR, mean)",TotalRevenue,52037,1236,348.431,299.2,3723.02,508.367,247.505,6148.0,1.46
+Cancel Rate (%),IsCanceled,52037,1236,29.977,0.0,100.0,35.194,0.0,100.0,1.17
+Family Share (%),HasFamily,52037,1236,9.703,0.0,100.0,14.968,0.0,100.0,1.54
+Repeat Guest Share (%),IsRepeatedGuest,52037,1236,2.769,0.0,100.0,17.476,0.0,100.0,6.31

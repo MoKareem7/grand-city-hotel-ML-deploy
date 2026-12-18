@@ -1,0 +1,112 @@
+{
+    "status": "passed",
+    "dataset_sha256": "103a48c6a4751ed43843ded19336086a8deb32bb9436de1e84d4ad8e5f2b50c9",
+    "manifest_sha256": "89467243c2b00d6b2814f9a88141416558169c649e0cc6b0c74a5bb3cb13ffda",
+    "configs_sha256": "50d1ea90719b355ffb8ef460560aac221df1ac0f2baca05b1b0ca7fb41192feb",
+    "implementation_sha256": {
+        "features.py": "03d42bf636ed7d77229f2d3ebab2773cf7a5063aeb0c7697d0b382bb8c9df569",
+        "split.py": "2be044c5369d84fc464dee7a9687560752700d9adfc593c32d8ee4f2b8bedc2a",
+        "preprocessing.py": "9c72582c8963486bfd77805b3f2df778dd05b36a14ce7f05d6110d28773c6771",
+        "train_baseline.py": "1346f7eb64ab92b1ba1efb6c4a1e09a4c70f3d1ca752dfc1d44830081d22af6b",
+        "tune.py": "e639f51660ab17480ba283428e6350a4857d0e959af8485042c44d5589be9254",
+        "leakage_checker.py": "51da0d2d8b3a2453227c24425dab66bb8d87db85d5cb5c0abbfc385ace22614f"
+    },
+    "models": {
+        "logreg": {
+            "features": [
+                "LeadTime",
+                "MarketSegment",
+                "CustomerType",
+                "PreviousCancellations",
+                "TotalOfSpecialRequests",
+                "Agent",
+                "Company",
+                "Country",
+                "DepositType",
+                "ArrivalDateYear"
+            ],
+            "best_trial": 12,
+            "cv_overfitting_gap": 0.007125669657632905,
+            "tuning_folds_sha256": "fa865e0d94c6a98244b52bdd8bbd0339e81d807f63dc2c3c0f1d57644fe43312",
+            "selected_pattern_overlap_fraction": 0.0,
+            "folds_audited": 5
+        },
+        "random_forest": {
+            "features": [
+                "LeadTime",
+                "ArrivalDateMonth",
+                "MarketSegment",
+                "DistributionChannel",
+                "CustomerType",
+                "PreviousCancellations",
+                "ReservedRoomType",
+                "Meal",
+                "TotalOfSpecialRequests",
+                "Agent",
+                "Country",
+                "DepositType",
+                "ArrivalDateYear",
+                "StaysInWeekNights"
+            ],
+            "best_trial": 2,
+            "cv_overfitting_gap": 0.018582910988007795,
+            "tuning_folds_sha256": "c7d1341ad4e0980ffbe255b9ae8f524e1a5e8c729fd57f3280b85ef58d052077",
+            "selected_pattern_overlap_fraction": 0.0,
+            "folds_audited": 5
+        },
+        "hist_gradient_boosting": {
+            "features": [
+                "LeadTime",
+                "CustomerType",
+                "PreviousCancellations",
+                "TotalOfSpecialRequests",
+                "Agent",
+                "Country",
+                "DepositType",
+                "ArrivalDateYear"
+            ],
+            "best_trial": 4,
+            "cv_overfitting_gap": 0.019897057507079263,
+            "tuning_folds_sha256": "52857014b581b2ad0afde97a23e3795cba62b627de0bda9be7e5540cbebef6d3",
+            "selected_pattern_overlap_fraction": 0.0,
+            "folds_audited": 5
+        },
+        "mlp": {
+            "features": [
+                "LeadTime",
+                "CustomerType",
+                "PreviousCancellations",
+                "TotalOfSpecialRequests",
+                "Agent",
+                "Country",
+                "DepositType",
+                "ArrivalDateYear"
+            ],
+            "best_trial": 14,
+            "cv_overfitting_gap": 0.01999422309822809,
+            "tuning_folds_sha256": "52857014b581b2ad0afde97a23e3795cba62b627de0bda9be7e5540cbebef6d3",
+            "selected_pattern_overlap_fraction": 0.0,
+            "folds_audited": 5
+        },
+        "catboost": {
+            "features": [
+                "LeadTime",
+                "MarketSegment",
+                "CustomerType",
+                "PreviousCancellations",
+                "TotalOfSpecialRequests",
+                "Agent",
+                "Country",
+                "DepositType",
+                "ArrivalDateYear",
+                "ArrivalDateWeekNumber"
+            ],
+            "best_trial": 0,
+            "cv_overfitting_gap": 0.01882667400117306,
+            "tuning_folds_sha256": "3d4b7b6e64ffd9f91c62b61d8f3683461fad145f92bc86366a86fd69950b1055",
+            "selected_pattern_overlap_fraction": 0.0,
+            "folds_audited": 5
+        }
+    },
+    "test_predictions_generated": false
+}

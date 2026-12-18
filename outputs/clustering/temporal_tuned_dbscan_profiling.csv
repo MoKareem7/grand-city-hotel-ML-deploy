@@ -1,0 +1,14 @@
+metric,column,train_normal_mean,train_outlier_mean,train_lift,test_normal_mean,test_outlier_mean,test_lift
+DaysInWaitingList (mean),DaysInWaitingList,0.072,42.045,584.12,0.066,9.224,140.72
+PreviousCancellations (mean),PreviousCancellations,0.023,0.728,31.16,0.006,0.481,75.99
+Babies (mean),Babies,0.004,0.131,31.5,0.002,0.141,60.2
+BookingChanges (mean),BookingChanges,0.206,1.252,6.08,0.209,1.639,7.83
+Zero-ADR Rate (%),IsZeroADR,2.109,4.805,2.28,1.006,5.485,5.45
+TotalNights (mean),TotalNights,3.009,5.048,1.68,3.193,5.62,1.76
+"LeadTime (days, mean)",LeadTime,66.044,135.788,2.06,91.172,185.833,2.04
+TotalGuests (mean),TotalGuests,1.99,1.984,1.0,2.073,2.131,1.03
+"ADR (EUR, mean)",ADR,104.959,89.799,0.86,122.61,109.074,0.89
+"TotalRevenue (EUR, mean)",TotalRevenue,318.019,483.884,1.52,393.09,664.458,1.69
+Cancel Rate (%),IsCanceled,27.443,35.449,1.29,33.92,39.451,1.16
+Family Share (%),HasFamily,9.135,19.402,2.12,10.026,25.949,2.59
+Repeat Guest Share (%),IsRepeatedGuest,2.853,14.506,5.08,2.624,14.135,5.39

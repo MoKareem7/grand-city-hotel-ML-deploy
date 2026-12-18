@@ -1,0 +1,39 @@
+{
+    "model": "mlp",
+    "features": [
+        "LeadTime",
+        "CustomerType",
+        "PreviousCancellations",
+        "TotalOfSpecialRequests",
+        "Agent",
+        "Country",
+        "DepositType",
+        "ArrivalDateYear"
+    ],
+    "encoding": "onehot",
+    "threshold": 0.5,
+    "selection_method": "nested_group_cv_permutation_roc_auc",
+    "selection_grouping": "all_candidates",
+    "selection_folds_sha256": "04ec41b8600a67a34b3834a9c0d7203a503f40c6e48a437ee969856d0403b114",
+    "dataset_sha256": "103a48c6a4751ed43843ded19336086a8deb32bb9436de1e84d4ad8e5f2b50c9",
+    "manifest_sha256": "89467243c2b00d6b2814f9a88141416558169c649e0cc6b0c74a5bb3cb13ffda",
+    "selection_auc_tolerance": 0.01,
+    "ranking_parameters": "untuned_defaults",
+    "outer_folds": 5,
+    "inner_folds": 2,
+    "importance_repeats": 1,
+    "importance_validation_max_rows": 1500,
+    "nested_cv": {
+        "n_features": 8.0,
+        "accuracy": 0.8345049473521404,
+        "precision": 0.8337802923121757,
+        "recall": 0.7546028775252058,
+        "f1": 0.7921774587606805,
+        "validation_roc_auc": 0.9158254422726403,
+        "average_precision": 0.903116644801997,
+        "train_roc_auc": 0.9399897489182021,
+        "cv_overfitting_gap": 0.024164306645561927,
+        "selected_pattern_overlap_fraction": 0.49366536104061315,
+        "cv_overfitting_warning": true
+    }
+}

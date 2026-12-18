@@ -1,0 +1,4 @@
+DepositType,bookings,canceled,not_canceled,cancellation_rate_pct,dataset_share_pct,small_group_warning
+No Deposit,66275,20221,46054,30.51,83.72,False
+Non Refund,12867,12843,24,99.81,16.25,False
+Refundable,20,14,6,70.0,0.03,True

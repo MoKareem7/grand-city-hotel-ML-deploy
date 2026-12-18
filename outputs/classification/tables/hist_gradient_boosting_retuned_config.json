@@ -1,0 +1,39 @@
+{
+    "model": "hist_gradient_boosting",
+    "encoding": "native",
+    "experiment": "TotalOfSpecialRequests+Country",
+    "features": [
+        "LeadTime",
+        "TotalGuests",
+        "TotalNights",
+        "ArrivalDateMonth",
+        "MarketSegment",
+        "DistributionChannel",
+        "CustomerType",
+        "IsRepeatedGuest",
+        "PreviousCancellations",
+        "PreviousBookingsNotCanceled",
+        "ReservedRoomType",
+        "Meal",
+        "Agent",
+        "TotalOfSpecialRequests",
+        "Country"
+    ],
+    "best_params": {
+        "classifier__min_samples_leaf": 15,
+        "classifier__max_leaf_nodes": 127,
+        "classifier__max_iter": 300,
+        "classifier__learning_rate": 0.07637477352001103,
+        "classifier__l2_regularization": 20,
+        "classifier__class_weight": null,
+        "classifier__max_features": 0.5
+    },
+    "roc_auc": 0.9271300383289349,
+    "previous_roc_auc": 0.9255032262274001,
+    "auc_change": 0.0016268121015348136,
+    "optimization": "optuna_tpe",
+    "optimization_metric": "roc_auc",
+    "best_trial": 23,
+    "n_trials": 30,
+    "random_seed": 42
+}

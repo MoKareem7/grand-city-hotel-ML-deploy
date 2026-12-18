@@ -1,0 +1,3 @@
+GroupsVsOther,bookings,canceled,not_canceled,cancellation_rate_pct,dataset_share_pct,small_group_warning
+Groups,13959,9620,4339,68.92,17.63,False
+Other segments,65203,23458,41745,35.98,82.37,False

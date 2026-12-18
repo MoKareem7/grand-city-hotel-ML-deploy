@@ -1,0 +1,41 @@
+{
+    "dataset_sha256": "103a48c6a4751ed43843ded19336086a8deb32bb9436de1e84d4ad8e5f2b50c9",
+    "manifest_sha256": "89467243c2b00d6b2814f9a88141416558169c649e0cc6b0c74a5bb3cb13ffda",
+    "members": [
+        "catboost",
+        "random_forest",
+        "mlp"
+    ],
+    "weights": {
+        "catboost": 0.5,
+        "random_forest": 0.3,
+        "mlp": 0.2
+    },
+    "features": [
+        "LeadTime",
+        "MarketSegment",
+        "CustomerType",
+        "PreviousCancellations",
+        "TotalOfSpecialRequests",
+        "Agent",
+        "Country",
+        "DepositType",
+        "ArrivalDateYear",
+        "ArrivalDateWeekNumber",
+        "ArrivalDateMonth",
+        "DistributionChannel",
+        "ReservedRoomType",
+        "Meal",
+        "StaysInWeekNights"
+    ],
+    "threshold": 0.5,
+    "evaluation": "common grouped folds on union features, OOF probabilities",
+    "oof_roc_auc": 0.9259580986094631,
+    "catboost_oof_roc_auc": 0.9248444518171253,
+    "test_reused": true,
+    "sklearn_version": "1.9.1",
+    "pandas_version": "3.0.1",
+    "numpy_version": "2.5.5",
+    "joblib_version": "1.6.0",
+    "catboost_version": "1.2.10"
+}

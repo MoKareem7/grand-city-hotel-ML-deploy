@@ -1,0 +1,2 @@
+model,run_type,fold,accuracy,precision,recall,f1,roc_auc,fit_seconds,score_seconds,training_rows,validation_rows
+svm_rbf,timing_pilot,1,0.7618256604967568,0.8908026179813986,0.48977272727272725,0.6320420383722352,0.809714877483062,66.04277920722961,20.948794841766357,50689,12642

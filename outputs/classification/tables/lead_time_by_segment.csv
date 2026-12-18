@@ -1,0 +1,34 @@
+MarketSegment,LeadTimeGroup,bookings,canceled,rate_pct
+Aviation,0–7,189,39,20.63
+Aviation,8–30,46,13,28.26
+Complementary,0–7,395,40,10.13
+Complementary,8–30,82,10,12.2
+Complementary,31–90,38,6,15.79
+Complementary,91–180,9,0,0.0
+Complementary,181+,3,0,0.0
+Corporate,0–7,1381,137,9.92
+Corporate,8–30,847,139,16.41
+Corporate,31–90,486,196,40.33
+Corporate,91–180,231,145,62.77
+Corporate,181+,32,23,71.88
+Direct,0–7,2278,248,10.89
+Direct,8–30,1199,250,20.85
+Direct,31–90,1227,274,22.33
+Direct,91–180,1004,194,19.32
+Direct,181+,364,90,24.73
+Groups,0–7,379,73,19.26
+Groups,8–30,1026,406,39.57
+Groups,31–90,2982,1643,55.1
+Groups,91–180,3081,2127,69.04
+Groups,181+,6491,5371,82.75
+Offline TA/TO,0–7,1145,188,16.42
+Offline TA/TO,8–30,1666,418,25.09
+Offline TA/TO,31–90,4279,1511,35.31
+Offline TA/TO,91–180,4466,2222,49.75
+Offline TA/TO,181+,5155,2826,54.82
+Online TA,0–7,4934,577,11.69
+Online TA,8–30,7675,2644,34.45
+Online TA,31–90,11763,4669,39.69
+Online TA,91–180,9415,4056,43.08
+Online TA,181+,4892,2541,51.94
+Undefined,0–7,2,2,100.0

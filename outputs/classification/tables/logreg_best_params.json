@@ -1,0 +1,40 @@
+{
+    "model": "logreg",
+    "features": [
+        "LeadTime",
+        "TotalGuests",
+        "TotalNights",
+        "ArrivalDateMonth",
+        "MarketSegment",
+        "DistributionChannel",
+        "CustomerType",
+        "IsRepeatedGuest",
+        "PreviousCancellations",
+        "PreviousBookingsNotCanceled",
+        "ReservedRoomType",
+        "Meal",
+        "Agent"
+    ],
+    "optimization_metric": "roc_auc",
+    "best_cv_score": 0.8187808117010686,
+    "best_params": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": "balanced"
+    },
+    "classifier_params": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 1000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": null,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+    }
+}

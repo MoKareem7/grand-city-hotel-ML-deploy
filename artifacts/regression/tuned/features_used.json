@@ -1,0 +1,54 @@
+{
+  "target": "ADR",
+  "dataset": "H2_regression_without_duplicates.csv",
+  "n_features": 20,
+  "numeric_features": [
+    "LeadTime",
+    "DaysSinceDay0",
+    "DayofBooking",
+    "StaysInWeekendNights",
+    "StaysInWeekNights",
+    "Adults",
+    "Children",
+    "Babies",
+    "IsRepeatedGuest",
+    "PreviousCancellations",
+    "PreviousBookingsNotCanceled",
+    "ArrivalMonth"
+  ],
+  "categorical_features": [
+    "Meal",
+    "MarketSegment",
+    "ReservedRoomType",
+    "Agent",
+    "Company",
+    "CustomerType",
+    "ArrivalSeason",
+    "ArrivalDayOfWeek"
+  ],
+  "derived_features": {
+    "DayofBooking": "DaysSinceDay0 - LeadTime",
+    "ArrivalMonth": "month of the arrival date, from DaysSinceDay0 (day 0 = 2015-07-01)",
+    "ArrivalSeason": "Winter / Spring / Summer / Autumn, from ArrivalMonth",
+    "ArrivalDayOfWeek": "Mon-Sun, from DaysSinceDay0 (day 0 = 2015-07-01, a Wednesday)"
+  },
+  "not_used": {
+    "Country": "removed from the feature set",
+    "RequiredCarParkingSpaces": "removed from the feature set",
+    "TotalOfSpecialRequests": "removed from the feature set",
+    "DepositType": "derived from payments, so it can leak the price",
+    "ReservationStatus": "known only after the stay",
+    "ReservationStatusDate": "known only after the stay",
+    "IsCanceled": "not known when the booking is priced",
+    "AssignedRoomType": "assigned after booking"
+  },
+  "split": {
+    "strategy": "random",
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 5,
+    "train_rows": 38373,
+    "test_rows": 9594,
+    "total_rows": 47967
+  }
+}

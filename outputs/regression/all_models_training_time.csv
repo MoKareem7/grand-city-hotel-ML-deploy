@@ -1,0 +1,13 @@
+Model,Training Time (s)
+Linear Regression Baseline,30.0
+Random Forest Baseline,18.54
+Gradient Boosting Baseline,51.37
+XGBoost Baseline,0.96
+MLP Baseline,234.52
+Linear Regression Tuned,19.66
+Random Forest Tuned,19.84
+Gradient Boosting Tuned,140.12
+XGBoost Tuned,2.21
+Three-model Blend,162.17
+Residual Hybrid Baseline,39.93
+Residual Hybrid Tuned,13.66

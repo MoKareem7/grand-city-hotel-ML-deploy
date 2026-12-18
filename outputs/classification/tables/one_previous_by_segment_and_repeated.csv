@@ -1,0 +1,14 @@
+MarketSegment,GuestType,bookings,canceled,rate_pct
+Aviation,Repeated,5,5,100.0
+Complementary,First-time,2,2,100.0
+Complementary,Repeated,18,6,33.33
+Corporate,First-time,117,117,100.0
+Corporate,Repeated,199,35,17.59
+Direct,First-time,72,72,100.0
+Direct,Repeated,24,13,54.17
+Groups,First-time,2694,2694,100.0
+Groups,Repeated,184,184,100.0
+Offline TA/TO,First-time,1352,1352,100.0
+Offline TA/TO,Repeated,66,63,95.45
+Online TA,First-time,390,390,100.0
+Online TA,Repeated,29,29,100.0

@@ -1,0 +1,91 @@
+{
+    "logreg": {
+        "model": "logreg",
+        "encoding": "onehot",
+        "experiment": "TotalOfSpecialRequests+Country+Company",
+        "features": [
+            "LeadTime",
+            "TotalGuests",
+            "TotalNights",
+            "ArrivalDateMonth",
+            "MarketSegment",
+            "DistributionChannel",
+            "CustomerType",
+            "IsRepeatedGuest",
+            "PreviousCancellations",
+            "PreviousBookingsNotCanceled",
+            "ReservedRoomType",
+            "Meal",
+            "Agent",
+            "TotalOfSpecialRequests",
+            "Country",
+            "Company"
+        ],
+        "best_params": {
+            "classifier__C": 0.1,
+            "classifier__class_weight": "balanced"
+        },
+        "roc_auc": 0.8820506720121504
+    },
+    "random_forest": {
+        "model": "random_forest",
+        "encoding": "onehot",
+        "experiment": "TotalOfSpecialRequests+Country",
+        "features": [
+            "LeadTime",
+            "TotalGuests",
+            "TotalNights",
+            "ArrivalDateMonth",
+            "MarketSegment",
+            "DistributionChannel",
+            "CustomerType",
+            "IsRepeatedGuest",
+            "PreviousCancellations",
+            "PreviousBookingsNotCanceled",
+            "ReservedRoomType",
+            "Meal",
+            "Agent",
+            "TotalOfSpecialRequests",
+            "Country"
+        ],
+        "best_params": {
+            "classifier__n_estimators": 100,
+            "classifier__min_samples_split": 2,
+            "classifier__min_samples_leaf": 1,
+            "classifier__max_features": 0.5,
+            "classifier__max_depth": 16,
+            "classifier__class_weight": "balanced"
+        },
+        "roc_auc": 0.9212875351456864
+    },
+    "hist_gradient_boosting": {
+        "model": "hist_gradient_boosting",
+        "encoding": "native",
+        "experiment": "TotalOfSpecialRequests+Country",
+        "features": [
+            "LeadTime",
+            "TotalGuests",
+            "TotalNights",
+            "ArrivalDateMonth",
+            "MarketSegment",
+            "DistributionChannel",
+            "CustomerType",
+            "IsRepeatedGuest",
+            "PreviousCancellations",
+            "PreviousBookingsNotCanceled",
+            "ReservedRoomType",
+            "Meal",
+            "Agent",
+            "TotalOfSpecialRequests",
+            "Country"
+        ],
+        "best_params": {
+            "classifier__min_samples_leaf": 10,
+            "classifier__max_leaf_nodes": 63,
+            "classifier__max_iter": 200,
+            "classifier__learning_rate": 0.1,
+            "classifier__l2_regularization": 10
+        },
+        "roc_auc": 0.9255032262274001
+    }
+}

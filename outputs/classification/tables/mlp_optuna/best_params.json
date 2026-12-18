@@ -1,0 +1,52 @@
+{
+  "model": "mlp",
+  "features": [
+    "LeadTime",
+    "TotalGuests",
+    "TotalNights",
+    "ArrivalDateMonth",
+    "MarketSegment",
+    "DistributionChannel",
+    "CustomerType",
+    "IsRepeatedGuest",
+    "PreviousCancellations",
+    "PreviousBookingsNotCanceled",
+    "ReservedRoomType",
+    "Meal"
+  ],
+  "trials": 20,
+  "random_seed": 42,
+  "optimization_metric": "mean_grouped_cv_roc_auc",
+  "best_trial": 3,
+  "best_params": {
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "alpha": 0.00019762189340280086,
+    "learning_rate_init": 0.0002692655251486473
+  },
+  "best_metrics": {
+    "trial": 3,
+    "classifier__hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "classifier__alpha": 0.00019762189340280086,
+    "classifier__learning_rate_init": 0.0002692655251486473,
+    "accuracy_mean": 0.7520623218092934,
+    "accuracy_std": 0.010436201502769837,
+    "precision_mean": 0.7913004713864208,
+    "precision_std": 0.044368201750012305,
+    "recall_mean": 0.5576993346986774,
+    "recall_std": 0.04831857318386328,
+    "f1_mean": 0.6520129314004717,
+    "f1_std": 0.021375813028648646,
+    "roc_auc_mean": 0.8188224941743446,
+    "roc_auc_std": 0.01430447983825781,
+    "average_precision_mean": 0.8114307432220093,
+    "average_precision_std": 0.014880408301381789,
+    "fit_seconds_mean": 15.432317161560059
+  },
+  "early_stopping": true
+}

@@ -1,0 +1,44 @@
+{
+    "dataset_sha256": "103a48c6a4751ed43843ded19336086a8deb32bb9436de1e84d4ad8e5f2b50c9",
+    "manifest_sha256": "89467243c2b00d6b2814f9a88141416558169c649e0cc6b0c74a5bb3cb13ffda",
+    "development_rows": 63331,
+    "test_rows": 15831,
+    "sklearn_version": "1.9.1",
+    "pandas_version": "3.1.0",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0",
+    "catboost_version": "1.2.10",
+    "decision_threshold": 0.5,
+    "overfitting_warning_threshold": 0.01,
+    "preferred_model": "catboost",
+    "preferred_model_basis": "highest development mean validation ROC-AUC, before test prediction",
+    "test_reused": true,
+    "test_limitation": "Previously evaluated holdout; comparative evaluation, not a fresh independent test.",
+    "cv_limitation": "Feature lists selected on development; model-specific tuning CV is selection-dependent.",
+    "cv_grouping": "model-selected predictors",
+    "holdout_grouping_check": "all candidate predictors",
+    "cv_overfitting_gap_definition": "mean fold training ROC-AUC minus mean fold validation ROC-AUC",
+    "final_generalization_gap_definition": "full development training ROC-AUC minus holdout test ROC-AUC",
+    "selected_predictor_pattern_overlap": {
+        "logreg": {
+            "matching_test_rows": 6985,
+            "fraction": 0.44122291706146166
+        },
+        "random_forest": {
+            "matching_test_rows": 2147,
+            "fraction": 0.1356199861032152
+        },
+        "hist_gradient_boosting": {
+            "matching_test_rows": 7174,
+            "fraction": 0.45316151853957426
+        },
+        "mlp": {
+            "matching_test_rows": 7174,
+            "fraction": 0.45316151853957426
+        },
+        "catboost": {
+            "matching_test_rows": 3400,
+            "fraction": 0.21476849219885036
+        }
+    }
+}

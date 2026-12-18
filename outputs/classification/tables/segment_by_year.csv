@@ -1,0 +1,22 @@
+MarketSegment,ArrivalDateYear,bookings,canceled,rate_pct
+Aviation,2016,127,29,22.83
+Aviation,2017,108,23,21.3
+Complementary,2015,131,14,10.69
+Complementary,2016,254,26,10.24
+Complementary,2017,142,16,11.27
+Corporate,2015,564,114,20.21
+Corporate,2016,1631,288,17.66
+Corporate,2017,782,238,30.43
+Direct,2015,964,167,17.32
+Direct,2016,2708,504,18.61
+Direct,2017,2400,385,16.04
+Groups,2015,4944,3250,65.74
+Groups,2016,4683,3499,74.72
+Groups,2017,4332,2871,66.27
+Offline TA/TO,2015,3996,1677,41.97
+Offline TA/TO,2016,8980,3901,43.44
+Offline TA/TO,2017,3735,1587,42.49
+Online TA,2015,3057,779,25.48
+Online TA,2016,19675,7148,36.33
+Online TA,2017,15947,6560,41.14
+Undefined,2015,2,2,100.0

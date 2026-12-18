@@ -1,0 +1,35 @@
+{
+    "model": "logreg",
+    "encoding": "onehot",
+    "experiment": "TotalOfSpecialRequests+Country+Company",
+    "features": [
+        "LeadTime",
+        "TotalGuests",
+        "TotalNights",
+        "ArrivalDateMonth",
+        "MarketSegment",
+        "DistributionChannel",
+        "CustomerType",
+        "IsRepeatedGuest",
+        "PreviousCancellations",
+        "PreviousBookingsNotCanceled",
+        "ReservedRoomType",
+        "Meal",
+        "Agent",
+        "TotalOfSpecialRequests",
+        "Country",
+        "Company"
+    ],
+    "best_params": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": "balanced"
+    },
+    "roc_auc": 0.8820506720121504,
+    "previous_roc_auc": 0.8820506720121504,
+    "auc_change": 0.0,
+    "optimization": "optuna_tpe",
+    "optimization_metric": "roc_auc",
+    "best_trial": 0,
+    "n_trials": 15,
+    "random_seed": 42
+}
